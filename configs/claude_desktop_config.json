@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "vinted-mcp-server": {
+      "command": "node",
+      "args": [
+        "/path/to/vinted-mcp-server/bin/server.mjs"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - apifyToken
+    properties:
+      apifyToken:
+        type: string
+        description: Apify API token
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/server.mjs'],
+      env: { APIFY_TOKEN: config.apifyToken }
+    })

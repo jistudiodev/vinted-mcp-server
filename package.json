@@ -1,0 +1,11 @@
+{
+  "name": "vinted-mcp-server",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP Server (stdio JSON-RPC 2.0) for Claude Desktop & Cursor to query Vinted across 18+ countries",
+  "type": "module",
+  "bin": {
+    "vinted-mcp-server": "./bin/server.mjs"
+  },
+  "license": "MIT",
+  "homepage": "https://apify.com/jistudio/vinted-scraper"
+}
